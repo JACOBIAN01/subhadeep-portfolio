@@ -3,11 +3,11 @@
     {
       "source": "/work/:slug",
       "destination": "/index.html"
-    },
-    {
-      "source": "/blog/:path+",
-      "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    { "source": "/blog", "destination": "/", "permanent": true },
+    { "source": "/blog/:path*", "destination": "/", "permanent": true }
   ],
   "headers": [
     {

@@ -1,4 +1,4 @@
-// The thin top bar used on inner pages (case studies, blog): a back link and the site name.
+// The thin top bar used on inner pages (case studies): a back link and the site name.
 import { PROFILE } from "../data/profileData";
 
 export default function PageHeader({ backHref, backLabel }) {
