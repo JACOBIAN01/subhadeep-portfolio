@@ -1,209 +1,138 @@
-\documentclass[letterpaper,10.5pt]{article}
+%-------------------------------------------------------------
+% Subhadeep Ghorai - CV (Technical Trainer, Chandigarh University)
+% Compile on Overleaf with pdfLaTeX
+%-------------------------------------------------------------
+\documentclass[a4paper,10pt]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
+\usepackage{xcolor}
 \usepackage{tabularx}
 
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-%----------PAGE MARGINS----------
-\addtolength{\oddsidemargin}{-0.6in}
-\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-.65in}
-\addtolength{\textheight}{1.4in}
-
-\urlstyle{same}
-\raggedbottom
+\definecolor{accent}{RGB}{0,51,102}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
 \raggedright
-\setlength{\tabcolsep}{0in}
 
-%----------SECTION FORMATTING----------
-\titleformat{\section}
-{\vspace{-3pt}\scshape\raggedright\large}
-{}{0em}{}
-[\color{black}\titlerule \vspace{-5pt}]
+% Section headings
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\vspace{-6pt}\color{accent}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 
-%----------CUSTOM COMMANDS----------
-\newcommand{\resumeItem}[1]{
-\item\small{#1 \vspace{-1pt}}
-}
+% Compact bullets
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=2pt, parsep=0pt, label=\textbullet}
 
-\newcommand{\resumeSubheading}[4]{
-\vspace{-2pt}\item
-\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-\textbf{#1} & #2 \\
-\textit{\small#3} & \textit{\small #4} \\
-\end{tabular*}\vspace{-5pt}
-}
-
-\newcommand{\resumeProjectHeading}[2]{
-\item
-\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-\small#1 & #2 \\
-\end{tabular*}\vspace{-5pt}
-}
-
-\newcommand{\resumeSubItem}[1]{
-\resumeItem{#1}\vspace{-4pt}
-}
-
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newcommand{\resumeSubHeadingListStart}{
-\begin{itemize}[leftmargin=0.15in, label={}]
-}
-
-\newcommand{\resumeSubHeadingListEnd}{
-\end{itemize}
-}
-
-\newcommand{\resumeItemListStart}{
-\begin{itemize}[leftmargin=0.18in, itemsep=-1pt]
-}
-
-\newcommand{\resumeItemListEnd}{
-\end{itemize}\vspace{-4pt}
-}
-
-%-------------------------------------------
-%%%%%% RESUME STARTS HERE %%%%%%
-%-------------------------------------------
+% Role / project heading: left bold title, right date
+\newcommand{\entry}[3]{%
+  \begin{tabularx}{\linewidth}{@{}X r@{}}
+    \textbf{#1} & #3 \\
+    \multicolumn{2}{@{}l}{\textit{#2}} \\
+  \end{tabularx}\vspace{-2pt}}
+\newcommand{\project}[2]{\textbf{#1} \textbar{} \small #2\normalsize\vspace{1pt}}
+\newcommand{\sep}{\enspace$\cdot$\enspace}
 
 \begin{document}
 
-%----------HEADING----------
+%----------------------------- HEADER -----------------------------
 \begin{center}
-\textbf{\Huge \scshape Subhadeep Ghorai} \\ \vspace{2pt}
-\small
-+91 7029043892 $|$
-\href{mailto:subhadeepghorai23@gmail.com}{subhadeepghorai23@gmail.com} $|$
-\href{https://www.linkedin.com/in/subhadeep-ghorai/}{linkedin.com/in/subhadeep-ghorai} $|$
-\href{https://github.com/JACOBIAN01}{github.com/JACOBIAN01} $|$
-\href{https://www.subhadeepghorai.in/}{subhadeepghorai.in}
+  {\Huge\bfseries Subhadeep Ghorai}\\[3pt]
+  {\large Technical Trainer \sep Software Engineer \sep System Design \& Full Stack Educator}\\[4pt]
+  \small
+  Pune, India \sep +91 7029043892 \sep
+  \href{mailto:subhadeepghorai23@gmail.com}{subhadeepghorai23@gmail.com} \sep
+  \href{https://www.subhadeepghorai.in}{\textcolor{accent}{\underline{Portfolio}}} \sep
+  \href{https://www.linkedin.com/in/subhadeep-ghorai}{\textcolor{accent}{\underline{LinkedIn}}} \sep
+  \href{https://github.com/JACOBIAN01}{\textcolor{accent}{\underline{GitHub}}}
 \end{center}
 
-%-----------SUMMARY-----------
-\section{Summary}
-\resumeSubHeadingListStart
-\resumeItem{
-SDE and System Design instructor building AI-agent evaluation systems and full-stack platforms on the MERN stack. Shipped a VS Code extension to the Marketplace using Node.js runtime internals, and a merged documentation fix to \texttt{electron/electron}. Open to SDE, New Grad and Instructor roles.
-}
-\resumeSubHeadingListEnd
+%----------------------------- PROFILE -----------------------------
+\section{Profile}
+Engineer-educator with \textbf{2.5+ years of classroom and live technical training}. I have delivered
+\textbf{100+ university lectures to 500+ engineers (4.48/5, 91.55\% CSAT)} and \textbf{2,500+ live coding
+sessions to students in 10+ countries}. I teach the way your programme describes: project-based, hands-on
+and industry-relevant. I build the tools my students learn with, including an AI autograder, a course
+management platform used across 2 campuses, and a multiplayer game that teaches SQL.
 
-%-----------EXPERIENCE-----------
-\section{Experience}
-\resumeSubHeadingListStart
-
-\resumeSubheading
-{Newton School of Technology}{Dec 2025 -- Present}
-{SDE + Instructor 1}{}
-\resumeItemListStart
-\resumeItem{
-Built AI-agent evaluation pipelines using Node.js and Claude API to autograde GitHub repos for 441 students in $\sim$110 minutes; evaluated 150+ student PRs and resolved 99 student grievances.
-}
-\resumeItem{
-Designed internal full-stack tools (React, Node.js, Express, MongoDB) for evaluation pipelines and operational workflows across the engineering program.
-}
-\resumeItem{
-Delivered 100+ technical lectures on Electron, React Native, System Design, OOP, and Software Engineering to 500+ engineers; 4.48/5 rating (91.55\% CSAT).
-}
-\resumeItemListEnd
-
-\resumeSubheading
-{Codingal}{Dec 2023 -- Jan 2026}
-{Teacher Mentor \& Senior Coding Instructor}{Remote}
-\resumeItemListStart
-\resumeItem{
-Designed and shipped \textbf{Atlas}, an operations platform (React, Node.js, Google Sheets API) replacing manual spreadsheet/Canva workflows for Codingal's teacher training programme; onboarded 100+ teachers in the first 10 days and automated 168+ certificates.
-}
-\resumeItem{
-Mentored 100+ students across 10+ countries through 2,500+ live sessions; promoted to Senior Coding Instructor (4.46/5 rating, 80\% renewal rate).
-}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-%-----------PROJECTS-----------
-\section{Projects}
-\resumeSubHeadingListStart
-
-\resumeProjectHeading
-{
-\href{https://github.com/JACOBIAN01/EventLoop-Studio}{\textbf{EventLoop Studio}}
-$|$ \emph{TypeScript, Node.js vm, Acorn, React, VS Code Extension}
-\href{https://marketplace.visualstudio.com/items?itemName=SubhadeepGhorai.eventloop-studio}{[Marketplace]}
-}{}
-\resumeItemListStart
-\resumeItem{
-Published VS Code extension executing JavaScript in a real Node \texttt{vm} sandbox with native Promise intrinsics for spec-correct async behavior.
-}
-\resumeItem{
-Built scrubbable step-by-step execution replay engine capturing push/pop, console calls, timer/microtask/phase transitions as reconstructable execution steps.
-}
-\resumeItem{
-Modeled browser and Node.js (libuv phases) execution semantics for accurate cross-runtime visualization.
-}
-\resumeItemListEnd
-
-\resumeProjectHeading
-{
-\href{https://github.com/JACOBIAN01/Application-Development-Course-Management-System}{\textbf{Application Development Course Management System}}
-$|$ \emph{React, Node.js, Express, MongoDB, Authentication}
-}{}
-\resumeItemListStart
-\resumeItem{
-Built a full-stack course platform tracking 2,000+ projects across 500+ students on 2 campuses; teachers evaluate progress against a read-only, week-bucketed GitHub commit history.
-}
-\resumeItem{
-Designed JWT-authenticated, role-based views (student, teacher, admin) with isolated data; captured commits are immutable evaluation evidence.
-}
-\resumeItem{
-Implemented scheduled commit sync via GitHub Actions (instead of an in-process timer, since the free host sleeps), repository submission tracking, and a 485-problem statement bank.
-}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-%-----------OPEN SOURCE-----------
-\section{Open Source}
-\resumeSubHeadingListStart
-\resumeItem{
-\textbf{electron/electron} -- Merged documentation fix (\href{https://github.com/electron/electron/pull/53114}{PR \#53114}) documenting that pending navigation delays \texttt{debugger.sendCommand()} resolution ($\sim$445ms) with timestamped logs.
-}
-\resumeSubHeadingListEnd
-
-%-----------TECHNICAL SKILLS-----------
-\section{Technical Skills}
-\begin{itemize}[leftmargin=0.15in, label={}]
-\small{\item{
-\textbf{Languages}{: JavaScript, TypeScript, Python, Java} \\[0.3em]
-\textbf{Frontend Architecture}{: React, React Native, Electron; state management, component design patterns} \\[0.3em]
-\textbf{Backend \& Databases}{: Node.js, Express.js, MongoDB, PostgreSQL} \\[0.3em]
-\textbf{Cloud \& Infrastructure}{: AWS, Docker, Kubernetes, GitHub Actions, CI/CD pipelines} \\[0.3em]
-\textbf{AI / LLM}{: Claude API, prompt engineering, tool use / function calling, MCP, RAG \& vector search, LLM evaluation, agent orchestration}
-}}
+%----------------------------- SPECIALIZATIONS -----------------------------
+\section{Training Specializations}
+\begin{itemize}
+  \item \textbf{Full Stack Development:} React, React Native, Electron, Node.js, Express, MongoDB, PostgreSQL, TypeScript, REST, JWT auth
+  \item \textbf{System Design:} OOP, SOLID, design principles, UML and ER modelling (LLD), and HLD; course designer and lead instructor
+  \item \textbf{DBMS / Advanced DBMS:} SQL (PostgreSQL, MySQL, SQLite), MongoDB, schema and ER design; built a game-based SQL learning platform
+  \item \textbf{Prompt Engineering and Agentic AI with LLM Workflows:} Claude API, tool use / function calling, MCP, agent orchestration, LLM evaluation, RAG
+  \item \textbf{Project-Based Learning:} capstone and course-project design, PR reviews, rubric-based evaluation, viva assessment
+  \item \textbf{Cloud and DevOps (working knowledge):} AWS, Docker, GitHub Actions, CI/CD, Linux, Vercel
 \end{itemize}
 
+%----------------------------- EXPERIENCE -----------------------------
+\section{Teaching \& Training Experience}
 
-%-----------EDUCATION-----------
+\entry{Newton School of Technology (ADYPU campus, Pune)}{Software Engineer \& Instructor (SME)}{Dec 2025 -- Present}
+\begin{itemize}
+  \item Deliver \textbf{100+ lectures} on System Design, OOP, Software Engineering, Application Development, React Native and Electron to \textbf{500+ engineering students}; rated \textbf{4.48/5 (91.55\% CSAT)}.
+  \item Designed the \textbf{System Design (LLD $\rightarrow$ HLD) course}: OOP, SOLID, design principles, UML/ER, then HLD, with AI tools built into practice.
+  \item Built an \textbf{AI-agent evaluation pipeline} (Node.js + Claude API) that autogrades the GitHub repos of \textbf{441 students in about 110 minutes}. Reviewed \textbf{150+ student PRs}, resolved \textbf{99 student grievances} and ran \textbf{30+ mock interviews}.
+  \item Built a \textbf{course management system} used in production to track \textbf{2,000+ projects for 500+ students across 2 campuses}, with a \textbf{485-problem statement bank} for project-based learning.
+  \item Set mid-semester and end-semester exams: a pen-and-paper paper (LaTeX), plus online question banks with MCQ, fill-in-the-blank, match-the-column, comprehension and subjective questions. Map each question to a Bloom's / RCSBE level.
+  \item Evaluate \textbf{internship viva} presentations against a 70-mark rubric, and design hands-on exercises such as a \textbf{bug-bounty challenge} built on a large React Native fintech codebase.
+\end{itemize}
+
+\vspace{3pt}
+\entry{Codingal (Remote)}{Coding Instructor $\rightarrow$ Senior Coding Instructor \& Teacher Mentor}{Dec 2023 -- Jan 2026}
+\begin{itemize}
+  \item Mentored \textbf{100+ students across 10+ countries} in \textbf{2,500+ live coding sessions}. Promoted to Senior Coding Instructor with a \textbf{4.46/5 rating} and \textbf{80\% renewal rate}.
+  \item \textbf{Trained other teachers:} built \textit{Atlas} (React, Node.js, Google Sheets API) to run the teacher-training programme. It onboarded \textbf{100+ teachers in 10 days} and automated \textbf{168+ certificates}.\end{itemize}
+
+%----------------------------- PROJECTS -----------------------------
+\section{Teaching Tools \& Projects}
+
+\project{\href{https://github.com/JACOBIAN01/SQL-Heist-City}{SQL Heist City}: multiplayer 3D browser game for teaching SQL}{TypeScript, Three.js, React, Node.js, PostgreSQL}
+\begin{itemize}
+  \item \textbf{268 SQL questions across 10 task types}. Each is seeded per student, so no two students can copy answers. Queries are graded in a locked-down SQLite sandbox.
+  \item Every question is tagged with \textbf{Bloom's taxonomy and RCSBE}. Includes a live mastery radar for each student, adaptive difficulty, spaced repetition, plain-English error explanations, and a teacher panel for classroom matches and CSV export.
+\end{itemize}
+
+\project{\href{https://marketplace.visualstudio.com/items?itemName=SubhadeepGhorai.eventloop-studio}{EventLoop Studio}: VS Code extension for teaching JavaScript internals}{TypeScript, Node vm, React}
+\begin{itemize}
+  \item Published on the VS Code Marketplace. Students step through the call stack, heap, timers, microtasks and event-loop phases, for both browser and Node.js (libuv), with a replay engine they can scrub through.
+\end{itemize}
+
+\project{\href{https://github.com/JACOBIAN01/Application-Development-Course-Management-System}{Application Development Course Management System}}{React, Node.js, Express, MongoDB}
+\begin{itemize}
+  \item JWT role-based views for students, teachers and admins. Builds a week-by-week, unchangeable record of each student's GitHub commits as evaluation evidence, synced on a schedule by GitHub Actions.
+\end{itemize}
+
+\project{\href{https://github.com/JACOBIAN01/subhd-claude-skills}{Agentic AI Tooling for Academics}}{Claude API, MCP, Claude skills}
+\begin{itemize}
+  \item Wrote agent skills that create MCQ, coding and assessment questions on the institute's LMS and generate course review reports. These cut out manual academic work that used to take 50+ hours a month.
+\end{itemize}
+
+%----------------------------- OPEN SOURCE -----------------------------
+\section{Open Source}
+\begin{itemize}
+  \item \textbf{electron/electron:} merged documentation fix (\href{https://github.com/electron/electron/pull/53114}{PR \#53114}), backed by timestamped logs.
+\end{itemize}
+
+%----------------------------- EDUCATION -----------------------------
 \section{Education}
-\resumeSubHeadingListStart
-\resumeSubheading
-{VIT-AP University}{September, 2026}
-{B.Tech in Electronics and Communication Engineering}{CGPA: 8.52/10}
-\resumeSubHeadingListEnd
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+  \textbf{B.Tech, Electronics and Communication Engineering}, VIT-AP University & 2022 -- 2026 \\
+  CGPA: \textbf{8.52/10} & \\
+\end{tabularx}
+
+%----------------------------- SKILLS -----------------------------
+\section{Technical Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Languages:} & \enspace JavaScript, TypeScript, Python, SQL \\
+  \textbf{Frontend:} & \enspace React, React Native, Electron, Tailwind CSS \\
+  \textbf{Backend \& Databases:} & \enspace Node.js, Express, MongoDB, PostgreSQL, MySQL, Firebase \\
+  \textbf{AI / LLM:} & \enspace Claude API, prompt engineering, tool use, MCP, RAG, LLM evaluation \\
+  \textbf{Cloud \& Tools:} & \enspace AWS, Docker, GitHub Actions, Git, Linux, Vercel \\
+\end{tabularx}
 
 \end{document}
